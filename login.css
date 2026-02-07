@@ -1,0 +1,37 @@
+nav{
+    font-size: x-large;
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+.profile button{
+    column-rule-color: black;
+    background-color: rgb(238, 232, 224);
+    border-radius: 2px;
+}
+.profile button:hover{
+    background-color: aliceblue;
+    color: black;
+}
+.profile input{
+    columns: black;
+    border-radius: 2px;
+}
+.profile select{
+    color: black;
+    background-color:rgb(238, 234, 230) ;
+    border-radius: 2px;
+}
+.profile textarea{
+    color: black;
+    background-color:rgb(240, 239, 239);
+    border-radius: 2px;
+}
+.profile select:hover{
+    background-color: aliceblue;
+    color: black;
+}
+.profile textarea:hover{
+    background-color: aliceblue;
+    color: black;
+}
